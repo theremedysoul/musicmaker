@@ -1,0 +1,10 @@
+{
+  "name": "꼬마 작곡가",
+  "short_name": "꼬마 작곡가",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fff8e7",
+  "theme_color": "#7b61ff",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

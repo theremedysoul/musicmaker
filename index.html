@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="꼬마 작곡가" />
+  <meta name="theme-color" content="#7b61ff" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Noto+Music&display=swap" rel="stylesheet" />
+  <title>꼬마 작곡가</title>
+</head>
+<body>
+  <div id="app">
+    <header class="row top">
+      <div class="brand">🎵 꼬마 작곡가</div>
+      <nav class="levels" id="levels"></nav>
+      <div class="spacer"></div>
+      <button class="btn" id="undoBtn" title="되돌리기">↶<span>되돌리기</span></button>
+      <button class="btn" id="clearBtn" title="모두 지우기">🧹<span>지우기</span></button>
+      <button class="btn" id="songBtn" title="노래">📂<span>노래</span></button>
+    </header>
+    <section class="row transport">
+      <button class="btn play" id="playBtn">▶<span>연주</span></button>
+      <button class="btn toggle" id="loopBtn" title="반복">🔁</button>
+      <div class="tempo">
+        <span>🐢</span>
+        <input type="range" id="tempo" min="50" max="180" step="5" />
+        <span>🐇</span>
+        <b id="tempoVal"></b>
+      </div>
+      <button class="btn" id="instBtn"></button>
+      <button class="btn toggle" id="metroBtn" title="메트로놈">🥁<span>박자소리</span></button>
+    </section>
+    <section class="row levelopts" id="levelOpts"></section>
+    <main id="stage">
+      <div id="hint"></div>
+      <div id="scroller"><svg id="staff" xmlns="http://www.w3.org/2000/svg"></svg></div>
+      <div id="status"></div>
+    </main>
+    <footer class="row palette" id="palette"></footer>
+    <div id="popup" class="popup hidden"></div>
+    <div id="sheet" class="sheet hidden"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

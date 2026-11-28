@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="110" fill="#7b61ff"/>
+  <g stroke="#fff" stroke-width="10" opacity=".55">
+    <line x1="60" y1="170" x2="452" y2="170"/><line x1="60" y1="220" x2="452" y2="220"/>
+    <line x1="60" y1="270" x2="452" y2="270"/><line x1="60" y1="320" x2="452" y2="320"/>
+    <line x1="60" y1="370" x2="452" y2="370"/>
+  </g>
+  <line x1="300" y1="345" x2="300" y2="140" stroke="#fff" stroke-width="16" stroke-linecap="round"/>
+  <path d="M300 140 q60 20 70 90 q-20-40-70-45z" fill="#fff"/>
+  <ellipse cx="268" cy="348" rx="40" ry="30" transform="rotate(-20 268 348)" fill="#ffd60a"/>
+  <ellipse cx="160" cy="300" rx="34" ry="26" transform="rotate(-20 160 300)" fill="#ff5fa2"/>
+</svg>
